@@ -1,0 +1,1503 @@
+<!doctype html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="./output.css" rel="stylesheet">
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+  >
+
+  <title>Natura</title>
+</head>
+
+<body class="bg-white">
+<header class=" w-full">
+      <nav
+        class="relative w-full bg-white border-b border-stone-200/50 py-3 sm:py-4 px-5 sm:px-6 md:px-12 shadow-sm sticky top-0 z-50"
+      >
+        <div class="container_1200 flex items-center justify-between mx-auto">
+          <a href="#home" class="flex items-center gap-3 shrink-0">
+            <img
+              src="./images/logo1.jpg"
+              alt="Natura Logo"
+              class="h-12 sm:h-16 md:h-20 w-auto object-contain"
+            />
+          </a>
+
+          <ul class="hidden md:flex items-center gap-6 lg:gap-8 text-sm font-medium">
+            <a
+              href="#home"
+              class="relative flex items-center gap-2 text-stone-700 hover:text-[#1E5328] py-1 transition-colors duration-300 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 hover:after:w-full after:h-[2px] after:bg-[#1E5328] after:transition-all after:duration-300"
+            >
+              <i class="fa-solid fa-house text-xs"></i>
+              Главная
+            </a>
+
+            <a
+              href="#products"
+              class="relative flex items-center gap-2 text-stone-700 hover:text-[#1E5328] py-1 transition-colors duration-300 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 hover:after:w-full after:h-[2px] after:bg-[#1E5328] after:transition-all after:duration-300"
+            >
+              <i class="fa-solid fa-seedling text-xs"></i>
+              Продукты
+            </a>
+
+            <a
+              href="#about"
+              class="relative flex items-center gap-2 text-stone-700 hover:text-[#1E5328] py-1 transition-colors duration-300 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 hover:after:w-full after:h-[2px] after:bg-[#1E5328] after:transition-all after:duration-300"
+            >
+              <i class="fa-solid fa-circle-info text-xs"></i>
+              О нас
+            </a>
+
+            <a
+              href="#delivery"
+              class="relative flex items-center gap-2 text-stone-700 hover:text-[#1E5328] py-1 transition-colors duration-300 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 hover:after:w-full after:h-[2px] after:bg-[#1E5328] after:transition-all after:duration-300"
+            >
+              <i class="fa-solid fa-truck text-xs"></i>
+              Доставка
+            </a>
+
+            <a
+              href="#contacts"
+              class="relative flex items-center gap-2 text-stone-700 hover:text-[#1E5328] py-1 transition-colors duration-300 after:content-[''] after:absolute after:left-0 after:bottom-0 after:w-0 hover:after:w-full after:h-[2px] after:bg-[#1E5328] after:transition-all after:duration-300"
+            >
+              <i class="fa-solid fa-phone text-xs"></i>
+              Контакты
+            </a>
+          </ul>
+
+          <div class="flex items-center gap-3 sm:gap-6">
+            <a
+              href="tel:+998776544201"
+              class="hidden lg:flex items-center gap-2 text-stone-800 font-bold text-sm hover:text-[#1E5328] transition-colors"
+            >
+              <i class="fa-solid fa-phone text-[#1E5328] text-xs"></i>
+              <span>+(998) 77 654 42 01</span>
+            </a>
+
+            <a
+              href="#order"
+              class="hidden md:inline-block bg-[#1e5328] hover:shadow-lg hover:-translate-y-0.5 text-white font-medium text-sm px-6 py-2.5 rounded-lg transition-all shadow-sm"
+            >
+              Заказать
+            </a>
+
+            <div class="relative cursor-pointer group">
+              <div
+                class="w-9 h-9 sm:w-10 sm:h-10 rounded-full flex items-center justify-center bg-white/60 text-[#1E5328] transition-all duration-300 group-hover:bg-[#1E5328] group-hover:text-white group-hover:shadow-lg group-hover:shadow-[#1E5328]/30 group-hover:-translate-y-0.5"
+              >
+                <i class="fa-solid fa-cart-shopping text-base sm:text-lg"></i>
+              </div>
+            </div>
+
+            <button
+              id="menuToggle"
+              type="button"
+              aria-label="Меню"
+              aria-expanded="false"
+              aria-controls="mobileMenu"
+              class="md:hidden w-9 h-9 sm:w-10 sm:h-10 flex items-center justify-center rounded-lg text-[#1E5328] bg-green-50 hover:bg-green-100 transition-colors duration-300"
+            >
+              <i id="menuIconOpen" class="fa-solid fa-bars text-lg"></i>
+              <i id="menuIconClose" class="fa-solid fa-xmark text-lg hidden"></i>
+            </button>
+          </div>
+        </div>
+
+        <div
+          id="mobileMenu"
+          class="hidden md:hidden absolute top-full left-0 w-full bg-white border-t border-stone-200/70 shadow-xl shadow-green-900/5 max-h-[calc(100vh-64px)] overflow-y-auto"
+        >
+          <ul class="flex flex-col divide-y divide-stone-100 px-5 sm:px-6">
+            <li>
+              <a
+                href="#home"
+                data-mobile-link
+                class="flex items-center gap-3 py-4 text-stone-700 font-medium hover:text-[#1E5328] transition-colors"
+              >
+                <span class="w-9 h-9 rounded-full bg-green-50 flex items-center justify-center text-[#1E5328]">
+                  <i class="fa-solid fa-house text-sm"></i>
+                </span>
+                Главная
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="#products"
+                data-mobile-link
+                class="flex items-center gap-3 py-4 text-stone-700 font-medium hover:text-[#1E5328] transition-colors"
+              >
+                <span class="w-9 h-9 rounded-full bg-green-50 flex items-center justify-center text-[#1E5328]">
+                  <i class="fa-solid fa-seedling text-sm"></i>
+                </span>
+                Продукты
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="#about"
+                data-mobile-link
+                class="flex items-center gap-3 py-4 text-stone-700 font-medium hover:text-[#1E5328] transition-colors"
+              >
+                <span class="w-9 h-9 rounded-full bg-green-50 flex items-center justify-center text-[#1E5328]">
+                  <i class="fa-solid fa-circle-info text-sm"></i>
+                </span>
+                О нас
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="#delivery"
+                data-mobile-link
+                class="flex items-center gap-3 py-4 text-stone-700 font-medium hover:text-[#1E5328] transition-colors"
+              >
+                <span class="w-9 h-9 rounded-full bg-green-50 flex items-center justify-center text-[#1E5328]">
+                  <i class="fa-solid fa-truck text-sm"></i>
+                </span>
+                Доставка
+              </a>
+            </li>
+
+            <li>
+              <a
+                href="#contacts"
+                data-mobile-link
+                class="flex items-center gap-3 py-4 text-stone-700 font-medium hover:text-[#1E5328] transition-colors"
+              >
+                <span class="w-9 h-9 rounded-full bg-green-50 flex items-center justify-center text-[#1E5328]">
+                  <i class="fa-solid fa-phone text-sm"></i>
+                </span>
+                Контакты
+              </a>
+            </li>
+          </ul>
+
+          <div class="px-5 sm:px-6 pb-6 pt-3 flex flex-col gap-3">
+            <a
+              href="tel:+998776544201"
+              class="flex items-center justify-center gap-2 text-stone-800 font-bold text-sm border border-stone-200 rounded-lg py-3 hover:border-[#1E5328] hover:text-[#1E5328] transition-colors"
+            >
+              <i class="fa-solid fa-phone text-[#1E5328] text-xs"></i>
+              <span>+(998) 77 654 42 01</span>
+            </a>
+
+            <a
+              href="#order"
+              data-mobile-link
+              class="w-full text-center bg-[#1e5328] hover:bg-green-700 text-white font-medium text-sm px-6 py-3 rounded-lg transition-all shadow-sm"
+            >
+              Заказать
+            </a>
+          </div>
+        </div>
+      </nav>
+
+    <section id="home" class="relative overflow-hidden bg-[#f7f6ef]">
+      <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+
+        <div class="min-h-[680px] lg:min-h-[650px] flex flex-col lg:flex-row items-center">
+
+          <div class="relative z-10 w-full lg:w-1/2 py-14 sm:py-16 lg:py-20">
+
+            <h1 class="text-black text-4xl sm:text-5xl md:text-6xl xl:text-7xl font-extrabold leading-[1.08]">
+              Натуральные и
+              <br>
+              <span class="text-[#1E5328]">
+                качественные продукты
+              </span>
+            </h1>
+
+            <p class="text-gray-600 text-base sm:text-lg md:text-xl max-w-xl mt-6 leading-relaxed">
+              Мы предлагаем орехи, бобовые и сублимированные фрукты
+              высочайшего качества и натуральности.
+            </p>
+
+            <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 mt-8">
+
+              <a
+                href="#products"
+                class="w-full sm:w-auto text-center bg-[#1E5328] text-white text-base sm:text-lg font-semibold py-3.5 px-7 rounded-xl transition-all duration-300 hover:bg-green-700 hover:-translate-y-1 hover:shadow-xl"
+              >
+                Смотреть каталог
+              </a>
+
+              <a
+                href="#contacts"
+                class="w-full sm:w-auto text-center border-2 border-[#1E5328] text-[#1E5328] text-base sm:text-lg font-semibold py-3.5 px-7 rounded-xl transition-all duration-300 hover:bg-[#1E5328] hover:text-white hover:-translate-y-1"
+              >
+                Связаться с нами
+              </a>
+
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-6 sm:gap-8 mt-10">
+
+              <div class="flex items-center gap-3">
+
+                <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-green-100 flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-leaf text-[#1E5328] text-lg sm:text-xl"></i>
+                </div>
+
+                <div>
+                  <p class="font-bold text-gray-800 text-sm sm:text-base">
+                    100% натурально
+                  </p>
+
+                  <p class="text-xs sm:text-sm text-gray-500">
+                    Качественный продукт
+                  </p>
+                </div>
+
+              </div>
+
+              <div class="flex items-center gap-3">
+
+                <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-green-100 flex items-center justify-center shrink-0">
+                  <i class="fa-solid fa-award text-[#1E5328] text-lg sm:text-xl"></i>
+                </div>
+
+                <div>
+                  <p class="font-bold text-gray-800 text-sm sm:text-base">
+                    Высокое качество
+                  </p>
+
+                  <p class="text-xs sm:text-sm text-gray-500">
+                    Отборное сырьё
+                  </p>
+                </div>
+
+              </div>
+
+            </div>
+
+          </div>
+
+          <div class="relative w-full lg:w-1/2 h-[350px] sm:h-[420px] lg:h-[550px] flex justify-center items-center">
+
+            <div class="absolute w-[280px] h-[280px] sm:w-[400px] sm:h-[400px] lg:w-[500px] lg:h-[500px] rounded-full bg-green-100"></div>
+
+            <img
+              src="./images/hero-img.png"
+              alt="Продукция Natura"
+              class="relative z-10 w-full max-w-[600px] h-full object-contain drop-shadow-2xl transition-all duration-500 hover:scale-105"
+            >
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="absolute bottom-0 left-0 w-full h-5 sm:h-8 bg-white rounded-t-[50%]"></div>
+
+    </section>
+    </header>
+  <main>
+    <!-- cardlar -->
+
+     <section id="products" class="w-full bg-[#f8f6f0] py-12 px-4 md:px-8 font-sans">
+        <div class="container_1200 space-y-16 ">
+          <div>
+            <div class="text-center mb-8">
+              <h2
+                class="text-2xl md:text-3xl font-bold text-[#1e392a] tracking-wide"
+              >
+                Орехи, бобовые и сухофрукты
+              </h2>
+              <div class="flex items-center justify-center gap-2 mt-2">
+                <span class="w-12 h-[1px] bg-stone-300"></span>
+                <span class="text-xs text-[#1e5328]">🍃</span>
+                <span class="w-12 h-[1px] bg-stone-300"></span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+              <div
+                class="bg-[#fcfbfa] border border-stone-200/80 rounded-2xl p-4 flex flex-col items-center justify-between shadow-sm hover:shadow-md transition-shadow"
+              >
+                <div class="w-full h-32 flex items-center justify-center mb-3">
+                  <img
+                    src="./imgs/oreh.jpg"
+                    alt="Грецкий орех"
+                    class="max-h-full max-w-full object-contain rounded-lg"
+                  />
+                </div>
+                <h3 class="text-stone-800 font-bold text-sm mb-1 text-center">
+                  Грецкий орех
+                </h3>
+                <p
+                  class="text-stone-500 text-[11px] mb-4 text-center leading-tight"
+                >
+                  В мешках по 25 кг<br />Упаковка по 5 кг
+                </p>
+                <a
+                  href="#order"
+                  class="w-full text-center bg-[#1e5328] hover:shadow-lg hover:-translate-y-0.5 text-white font-medium text-xs py-2 px-4 rounded-lg transition-all shadow-sm"
+                  >Подробнее</a
+                >
+              </div>
+
+              <div
+                class="bg-[#fcfbfa] border border-stone-200/80 rounded-2xl p-4 flex flex-col items-center justify-between shadow-sm hover:shadow-md transition-shadow"
+              >
+                <div class="w-full h-32 flex items-center justify-center mb-3">
+                  <img
+                    src="./imgs/pista.avif"
+                    alt="Фисташка"
+                    class="max-h-full max-w-full object-contain rounded-lg"
+                  />
+                </div>
+                <h3 class="text-stone-800 font-bold text-sm mb-1 text-center">
+                  Фисташка
+                </h3>
+                <p
+                  class="text-stone-500 text-[11px] mb-4 text-center leading-tight"
+                >
+                  В мешках по 25 кг<br />Упаковка по 5 кг
+                </p>
+                <a
+                  href="#order"
+                  class="w-full text-center bg-[#1e5328] hover:shadow-lg hover:-translate-y-0.5 text-white font-medium text-xs py-2 px-4 rounded-lg transition-all shadow-sm"
+                  >Подробнее</a
+                >
+              </div>
+
+              <div
+                class="bg-[#fcfbfa] border border-stone-200/80 rounded-2xl p-4 flex flex-col items-center justify-between shadow-sm hover:shadow-md transition-shadow"
+              >
+                <div class="w-full h-32 flex items-center justify-center mb-3">
+                  <img
+                    src="./imgs/mash.webp"
+                    alt="Маш"
+                    class="max-h-full max-w-full object-contain rounded-lg"
+                  />
+                </div>
+                <h3 class="text-stone-800 font-bold text-sm mb-1 text-center">
+                  Маш
+                </h3>
+                <p
+                  class="text-stone-500 text-[11px] mb-4 text-center leading-tight"
+                >
+                  В мешках по 25 кг<br />Упаковка по 5 кг
+                </p>
+                <a
+                  href="#order"
+                  class="w-full text-center bg-[#1e5328] hover:shadow-lg hover:-translate-y-0.5 text-white font-medium text-xs py-2 px-4 rounded-lg transition-all shadow-sm"
+                  >Подробнее</a
+                >
+              </div>
+
+              <div
+                class="bg-[#fcfbfa] border border-stone-200/80 rounded-2xl p-4 flex flex-col items-center justify-between shadow-sm hover:shadow-md transition-shadow"
+              >
+                <div class="w-full h-32 flex items-center justify-center mb-3">
+                  <img
+                    src="./imgs/fasol.webp"
+                    alt="Фасоль"
+                    class="max-h-full max-w-full object-contain rounded-lg"
+                  />
+                </div>
+                <h3 class="text-stone-800 font-bold text-sm mb-1 text-center">
+                  Фасоль
+                </h3>
+                <p
+                  class="text-stone-500 text-[11px] mb-4 text-center leading-tight"
+                >
+                  В мешках по 25 кг<br />Упаковка по 5 кг
+                </p>
+                <a
+                  href="#order"
+                  class="w-full text-center bg-[#1e5328] hover:shadow-lg hover:-translate-y-0.5 text-white font-medium text-xs py-2 px-4 rounded-lg transition-all shadow-sm"
+                  >Подробнее</a
+                >
+              </div>
+
+              <div
+                class="bg-[#fcfbfa] border border-stone-200/80 rounded-2xl p-4 flex flex-col items-center justify-between shadow-sm hover:shadow-md transition-shadow"
+              >
+                <div class="w-full h-32 flex items-center justify-center mb-3">
+                  <img
+                    src="./imgs/гарох.jpg"
+                    alt="Горох"
+                    class="max-h-full max-w-full object-contain rounded-lg"
+                  />
+                </div>
+                <h3 class="text-stone-800 font-bold text-sm mb-1 text-center">
+                  Горох
+                </h3>
+                <p
+                  class="text-stone-500 text-[11px] mb-4 text-center leading-tight"
+                >
+                  В мешках по 25 кг<br />Упаковка по 5 кг
+                </p>
+                <a
+                  href="#order"
+                  class="w-full text-center bg-[#1e5328] hover:shadow-lg hover:-translate-y-0.5 text-white font-medium text-xs py-2 px-4 rounded-lg transition-all shadow-sm"
+                  >Подробнее</a
+                >
+              </div>
+
+              <div
+                class="bg-[#fcfbfa] border border-stone-200/80 rounded-2xl p-4 flex flex-col items-center justify-between shadow-sm hover:shadow-md transition-shadow"
+              >
+                <div class="w-full h-32 flex items-center justify-center mb-3">
+                  <img
+                    src="./imgs/кураага.jpg"
+                    alt="Курага"
+                    class="max-h-full max-w-full object-contain rounded-lg"
+                  />
+                </div>
+                <h3 class="text-stone-800 font-bold text-sm mb-1 text-center">
+                  Курага
+                </h3>
+                <p
+                  class="text-stone-500 text-[11px] mb-4 text-center leading-tight"
+                >
+                  В мешках по 25 кг<br />Упаковка по 5 кг
+                </p>
+                <a
+                  href="#order"
+                  class="w-full text-center bg-[#1e5328] hover:shadow-lg hover:-translate-y-0.5 text-white font-medium text-xs py-2 px-4 rounded-lg transition-all shadow-sm"
+                  >Подробнее</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div>
+            <div class="text-center mb-8">
+              <h2
+                class="text-2xl md:text-3xl font-bold text-[#1e392a] tracking-wide"
+              >
+                Сухофрукты сублимационной сушки
+              </h2>
+              <div class="flex items-center justify-center gap-2 mt-2">
+                <span class="w-12 h-[1px] bg-stone-300"></span>
+                <span class="text-xs text-[#1e5328]">🍃</span>
+                <span class="w-12 h-[1px] bg-stone-300"></span>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-4">
+              <div
+                class="bg-[#fcfbfa] border border-stone-200/80 rounded-2xl p-4 flex flex-col items-center justify-between shadow-sm hover:shadow-md transition-shadow"
+              >
+                <div class="w-full h-32 flex items-center justify-center mb-3">
+                  <img
+                    src="./imgs/дыня.jfif"
+                    alt="Дыня"
+                    class="max-h-full max-w-full object-contain rounded-lg"
+                  />
+                </div>
+                <h3 class="text-stone-800 font-bold text-sm mb-1 text-center">
+                  Дыня
+                </h3>
+                <p
+                  class="text-stone-500 text-[11px] mb-4 text-center leading-tight"
+                >
+                  В мешках по 25 кг<br />Упаковка по 5 кг
+                </p>
+                <a
+                  href="#order"
+                  class="w-full text-center bg-[#1e5328] hover:shadow-lg hover:-translate-y-0.5 text-white font-medium text-xs py-2 px-4 rounded-lg transition-all shadow-sm"
+                  >Подробнее</a
+                >
+              </div>
+
+              <div
+                class="bg-[#fcfbfa] border border-stone-200/80 rounded-2xl p-4 flex flex-col items-center justify-between shadow-sm hover:shadow-md transition-shadow"
+              >
+                <div class="w-full h-32 flex items-center justify-center mb-3">
+                  <img
+                    src="./imgs/яблоко.jpg"
+                    alt="Яблоко"
+                    class="max-h-full max-w-full object-contain rounded-lg"
+                  />
+                </div>
+                <h3 class="text-stone-800 font-bold text-sm mb-1 text-center">
+                  Яблоко
+                </h3>
+                <p
+                  class="text-stone-500 text-[11px] mb-4 text-center leading-tight"
+                >
+                  В мешках по 25 кг<br />Упаковка по 5 кг
+                </p>
+                <a
+                  href="#order"
+                  class="w-full text-center bg-[#1e5328] hover:shadow-lg hover:-translate-y-0.5 text-white font-medium text-xs py-2 px-4 rounded-lg transition-all shadow-sm"
+                  >Подробнее</a
+                >
+              </div>
+
+              <div
+                class="bg-[#fcfbfa] border border-stone-200/80 rounded-2xl p-4 flex flex-col items-center justify-between shadow-sm hover:shadow-md transition-shadow"
+              >
+                <div class="w-full h-32 flex items-center justify-center mb-3">
+                  <img
+                    src="./imgs/хурма.jfif"
+                    alt="Хурма"
+                    class="max-h-full max-w-full object-contain rounded-lg"
+                  />
+                </div>
+                <h3 class="text-stone-800 font-bold text-sm mb-1 text-center">
+                  Хурма
+                </h3>
+                <p
+                  class="text-stone-500 text-[11px] mb-4 text-center leading-tight"
+                >
+                  В мешках по 25 кг<br />Упаковка по 5 кг
+                </p>
+                <a
+                  href="#order"
+                  class="w-full text-center bg-[#1e5328] hover:shadow-lg hover:-translate-y-0.5 text-white font-medium text-xs py-2 px-4 rounded-lg transition-all shadow-sm"
+                  >Подробнее</a
+                >
+              </div>
+
+              <div
+                class="bg-[#fcfbfa] border border-stone-200/80 rounded-2xl p-4 flex flex-col items-center justify-between shadow-sm hover:shadow-md transition-shadow"
+              >
+                <div class="w-full h-32 flex items-center justify-center mb-3">
+                  <img
+                    src="./imgs/свекла.jpg"
+                    alt="Свёкла"
+                    class="max-h-full max-w-full object-contain rounded-lg"
+                  />
+                </div>
+                <h3 class="text-stone-800 font-bold text-sm mb-1 text-center">
+                  Свёкла
+                </h3>
+                <p
+                  class="text-stone-500 text-[11px] mb-4 text-center leading-tight"
+                >
+                  В мешках по 25 кг<br />Упаковка по 5 кг
+                </p>
+                <a
+                  href="#order"
+                  class="w-full text-center bg-[#1e5328] hover:shadow-lg hover:-translate-y-0.5 text-white font-medium text-xs py-2 px-4 rounded-lg transition-all shadow-sm"
+                  >Подробнее</a
+                >
+              </div>
+
+              <div
+                class="bg-[#fcfbfa] border border-stone-200/80 rounded-2xl p-4 flex flex-col items-center justify-between shadow-sm hover:shadow-md transition-shadow"
+              >
+                <div class="w-full h-32 flex items-center justify-center mb-3">
+                  <img
+                    src="./imgs/лук.png"
+                    alt="Лук"
+                    class="max-h-full max-w-full object-contain rounded-lg"
+                  />
+                </div>
+                <h3 class="text-stone-800 font-bold text-sm mb-1 text-center">
+                  Лук
+                </h3>
+                <p
+                  class="text-stone-500 text-[11px] mb-4 text-center leading-tight"
+                >
+                  В мешках по 25 кг<br />Упаковка по 5 кг
+                </p>
+                <a
+                  href="#order"
+                  class="w-full text-center bg-[#1e5328] hover:shadow-lg hover:-translate-y-0.5 text-white font-medium text-xs py-2 px-4 rounded-lg transition-all shadow-sm"
+                  >Подробнее</a
+                >
+              </div>
+
+              <div
+                class="bg-[#fcfbfa] border border-stone-200/80 rounded-2xl p-4 flex flex-col items-center justify-between shadow-sm hover:shadow-md transition-shadow"
+              >
+                <div class="w-full h-32 flex items-center justify-center mb-3">
+                  <img
+                    src="./imgs/тыква.webp"
+                    alt="Тыква"
+                    class="max-h-full max-w-full object-contain rounded-lg"
+                  />
+                </div>
+                <h3 class="text-stone-800 font-bold text-sm mb-1 text-center">
+                  Тыква
+                </h3>
+                <p
+                  class="text-stone-500 text-[11px] mb-4 text-center leading-tight"
+                >
+                  В мешках по 25 кг<br />Упаковка по 5 кг
+                </p>
+                <a
+                  href="#order"
+                  class="w-full text-center bg-[#1e5328] hover:shadow-lg hover:-translate-y-0.5 text-white font-medium text-xs py-2 px-4 rounded-lg transition-all shadow-sm"
+                  >Подробнее</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+ <section id="about" class="bg-white py-16 sm:py-20 lg:py-24 overflow-hidden">
+
+  <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
+
+      <div class="relative order-2 lg:order-1">
+
+        <div class="absolute -top-6 -left-6 w-24 h-24 sm:w-32 sm:h-32 rounded-full bg-green-50 -z-10"></div>
+        <div class="absolute -bottom-8 -right-4 w-20 h-20 sm:w-28 sm:h-28 rounded-full bg-[#D5A928]/10 -z-10"></div>
+
+        <div class="relative bg-[#1E5328] rounded-3xl p-8 sm:p-10 lg:p-12 overflow-hidden shadow-xl shadow-green-900/20">
+
+          <i class="fa-solid fa-leaf absolute top-6 right-8 text-white/5 text-8xl rotate-[15deg]"></i>
+          <i class="fa-solid fa-leaf absolute bottom-10 left-10 text-white/5 text-6xl -rotate-[20deg]"></i>
+
+          <i class="fa-solid fa-quote-left text-[#D5A928] text-3xl sm:text-4xl"></i>
+
+          <p class="relative text-white text-xl sm:text-2xl lg:text-3xl font-semibold leading-snug mt-5">
+            Натуральность — это не просто слово. Это то,
+            как мы выбираем, храним и доставляем каждый продукт.
+          </p>
+
+          <div class="flex items-center gap-3 mt-8">
+            <span class="w-10 h-[3px] bg-[#D5A928] rounded-full"></span>
+            <span class="text-green-100 text-sm sm:text-base font-medium tracking-wide">
+              Наша философия
+            </span>
+          </div>
+
+        </div>
+
+        <div class="relative sm:absolute sm:-bottom-8 sm:-right-6 mt-5 sm:mt-0 w-fit sm:max-w-[240px] bg-white rounded-2xl shadow-2xl shadow-green-900/15 border border-green-100 px-5 py-4 flex items-center gap-4">
+
+          <div class="w-12 h-12 shrink-0 rounded-full bg-[#D5A928]/15 flex items-center justify-center">
+            <i class="fa-solid fa-medal text-[#D5A928] text-xl"></i>
+          </div>
+
+          <div>
+            <p class="text-gray-900 font-bold text-sm sm:text-base leading-tight">
+              100% проверенное
+            </p>
+            <p class="text-gray-500 text-xs sm:text-sm">
+              качество продукции
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="order-1 lg:order-2">
+
+        <p class="text-[#1E5328] font-semibold text-sm sm:text-base uppercase tracking-[3px]">
+          О компании
+        </p>
+
+        <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-gray-900 mt-2">
+          Natura — вкус
+          <span class="text-[#1E5328]">натуральности</span>
+        </h2>
+
+        <div class="w-20 sm:w-28 h-1 bg-[#D5A928] mt-4 rounded-full"></div>
+
+        <p class="text-gray-500 text-base sm:text-lg leading-relaxed mt-6 max-w-xl">
+          Мы поставляем отборные орехи, бобовые культуры и сублимированные
+          фрукты, тщательно отобранные по цвету, размеру и вкусу. Каждая
+          партия проходит проверку качества, прежде чем попасть к вам на стол.
+        </p>
+
+        <div class="grid grid-cols-3 gap-4 sm:gap-6 mt-9 pt-8 border-t border-gray-100">
+
+          <div class="text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <i class="fa-solid fa-calendar-check text-[#1E5328] text-base sm:text-lg"></i>
+              <span class="text-2xl sm:text-3xl font-extrabold text-gray-900">8+</span>
+            </div>
+            <p class="text-gray-500 text-xs sm:text-sm mt-1 leading-snug">
+              лет на рынке
+            </p>
+          </div>
+
+          <div class="text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <i class="fa-solid fa-users text-[#1E5328] text-base sm:text-lg"></i>
+              <span class="text-2xl sm:text-3xl font-extrabold text-gray-900">500+</span>
+            </div>
+            <p class="text-gray-500 text-xs sm:text-sm mt-1 leading-snug">
+              довольных клиентов
+            </p>
+          </div>
+
+          <div class="text-center sm:text-left">
+            <div class="flex items-center justify-center sm:justify-start gap-2">
+              <i class="fa-solid fa-boxes-stacked text-[#1E5328] text-base sm:text-lg"></i>
+              <span class="text-2xl sm:text-3xl font-extrabold text-gray-900">20+</span>
+            </div>
+            <p class="text-gray-500 text-xs sm:text-sm mt-1 leading-snug">
+              видов продукции
+            </p>
+          </div>
+
+        </div>
+
+        <a
+          href="#contacts"
+          class="inline-flex items-center gap-3 mt-9 bg-[#1E5328] text-white text-base font-semibold py-3.5 px-7 rounded-xl transition-all duration-300 hover:bg-green-700 hover:-translate-y-1 hover:shadow-xl"
+        >
+          Связаться с нами
+          <i class="fa-solid fa-arrow-right"></i>
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+ <section id="delivery" class="bg-[#f7f6ef] py-12 sm:py-16 lg:py-20">
+
+  <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+
+    <div class="text-center mb-10 sm:mb-12">
+
+      <p class="text-[#1E5328] font-semibold text-sm sm:text-base uppercase tracking-[3px]">
+        Удобный сервис
+      </p>
+
+      <h2 class="text-3xl sm:text-4xl md:text-5xl font-extrabold text-gray-900 mt-2">
+        Оформите заказ
+        <span class="text-[#1E5328]">просто и быстро</span>
+      </h2>
+
+      <div class="w-20 sm:w-28 h-1 bg-[#D5A928] mx-auto mt-4 rounded-full"></div>
+
+    </div>
+
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-5 lg:gap-7">
+
+
+      <div
+        class="
+        group
+        bg-white
+        rounded-2xl
+        p-6 sm:p-7
+        border border-green-100
+        shadow-sm
+        transition-all duration-300
+        hover:-translate-y-2
+        hover:shadow-xl
+        hover:shadow-green-900/10
+        "
+      >
+
+        <div class="flex items-center justify-between">
+
+          <div
+            class="
+            w-14 h-14 sm:w-16 sm:h-16
+            rounded-2xl
+            bg-green-50
+            flex items-center justify-center
+            transition-all duration-300
+            group-hover:bg-[#1E5328]
+            "
+          >
+            <i
+              class="
+              fa-solid fa-truck
+              text-2xl sm:text-3xl
+              text-[#1E5328]
+              group-hover:text-white
+              transition-colors duration-300
+              "
+            ></i>
+          </div>
+
+          <span class="text-4xl font-black text-green-50">
+            01
+          </span>
+
+        </div>
+
+
+        <h3 class="text-xl sm:text-2xl font-bold text-gray-900 mt-6">
+          Быстрая доставка
+        </h3>
+
+        <p class="text-gray-500 text-sm sm:text-base leading-relaxed mt-3">
+          Аккуратно упаковываем ваш заказ и быстро
+          доставляем по указанному адресу.
+        </p>
+
+
+        <div class="flex items-center gap-2 mt-5 text-[#1E5328]">
+
+          <i class="fa-solid fa-location-dot text-sm"></i>
+
+          <span class="text-sm font-semibold">
+            По всему Узбекистану
+          </span>
+
+        </div>
+
+      </div>
+
+
+      <div
+        class="
+        group
+        bg-white
+        rounded-2xl
+        p-6 sm:p-7
+        border border-green-100
+        shadow-sm
+        transition-all duration-300
+        hover:-translate-y-2
+        hover:shadow-xl
+        hover:shadow-green-900/10
+        "
+      >
+
+        <div class="flex items-center justify-between">
+
+          <div
+            class="
+            w-14 h-14 sm:w-16 sm:h-16
+            rounded-2xl
+            bg-green-50
+            flex items-center justify-center
+            transition-all duration-300
+            group-hover:bg-[#1E5328]
+            "
+          >
+            <i
+              class="
+              fa-solid fa-credit-card
+              text-2xl sm:text-3xl
+              text-[#1E5328]
+              group-hover:text-white
+              transition-colors duration-300
+              "
+            ></i>
+          </div>
+
+          <span class="text-4xl font-black text-green-50">
+            02
+          </span>
+
+        </div>
+
+
+        <h3 class="text-xl sm:text-2xl font-bold text-gray-900 mt-6">
+          Удобная оплата
+        </h3>
+
+        <p class="text-gray-500 text-sm sm:text-base leading-relaxed mt-3">
+          Выберите удобный для вас способ оплаты.
+          Процесс оформления заказа прост и удобен.
+        </p>
+
+
+        <div class="flex flex-wrap gap-2 mt-5">
+
+          <span class="px-3 py-1.5 rounded-full bg-green-50 text-[#1E5328] text-xs sm:text-sm font-medium">
+            Наличные
+          </span>
+
+          <span class="px-3 py-1.5 rounded-full bg-green-50 text-[#1E5328] text-xs sm:text-sm font-medium">
+            Карта
+          </span>
+
+          <span class="px-3 py-1.5 rounded-full bg-green-50 text-[#1E5328] text-xs sm:text-sm font-medium">
+            Click
+          </span>
+
+        </div>
+
+      </div>
+
+
+      <div
+        class="
+        group
+        bg-[#1E5328]
+        rounded-2xl
+        p-6 sm:p-7
+        shadow-lg
+        transition-all duration-300
+        hover:-translate-y-2
+        hover:shadow-2xl
+        "
+      >
+
+        <div class="flex items-center justify-between">
+
+          <div
+            class="
+            w-14 h-14 sm:w-16 sm:h-16
+            rounded-2xl
+            bg-white/10
+            flex items-center justify-center
+            transition-all duration-300
+            group-hover:bg-white
+            "
+          >
+            <i
+              class="
+              fa-solid fa-headset
+              text-2xl sm:text-3xl
+              text-white
+              group-hover:text-[#1E5328]
+              transition-colors duration-300
+              "
+            ></i>
+          </div>
+
+          <span class="text-4xl font-black text-white/10">
+            03
+          </span>
+
+        </div>
+
+
+        <h3 class="text-xl sm:text-2xl font-bold text-white mt-6">
+          Оформить заказ
+        </h3>
+
+        <p class="text-green-100 text-sm sm:text-base leading-relaxed mt-3">
+          Если у вас есть вопросы по выбору товара
+          или оформлению заказа, свяжитесь с нами.
+        </p>
+
+
+        <a
+          href="tel:+998773651111"
+          class="
+          inline-flex items-center gap-3
+          mt-5
+          bg-white
+          text-[#1E5328]
+          font-bold
+          px-5 py-3
+          rounded-xl
+          transition-all duration-300
+          hover:bg-[#D5A928]
+          hover:text-white
+          "
+        >
+          <i class="fa-solid fa-phone"></i>
+
+          <span>
+            +998 77 365 11 11
+          </span>
+        </a>
+
+      </div>
+
+    </div>
+
+
+    
+
+  </div>
+
+</section>
+
+    <section id="contacts" class="bg-white py-16 sm:py-20 lg:py-24">
+
+      <div class="max-w-6xl mx-auto px-5 sm:px-6 lg:px-8">
+
+        <div class="flex flex-col items-center text-center mb-10 sm:mb-14">
+
+          <h2 class="text-[#1E5328] text-3xl sm:text-4xl md:text-5xl font-bold">
+            Свяжитесь с нами
+          </h2>
+
+          <div class="w-24 sm:w-32 h-1 bg-[#D5A928] mt-4 rounded-full"></div>
+
+          <p class="text-gray-500 text-sm sm:text-base max-w-xl mt-4">
+            Если у вас есть вопросы или нужна дополнительная информация
+            о нашей продукции, свяжитесь с нами.
+          </p>
+
+        </div>
+
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-10">
+
+          <div class="w-full rounded-2xl bg-white border border-green-100 shadow-xl shadow-green-900/10 px-5 sm:px-8 py-6 sm:py-8 transition-all duration-300 hover:shadow-2xl hover:shadow-green-900/20">
+
+            <div class="flex items-center gap-4 transition-all duration-300 hover:translate-x-2">
+
+              <div class="w-12 h-12 sm:w-14 sm:h-14 shrink-0 rounded-full bg-[#1E5328] flex items-center justify-center">
+                <i class="fa-solid fa-phone text-lg sm:text-xl text-white"></i>
+              </div>
+
+              <div>
+                <p class="text-xs sm:text-sm text-gray-400 mb-1">
+                  Телефон
+                </p>
+
+                <a href="tel:+998773651111" class="text-lg sm:text-xl md:text-2xl font-semibold text-gray-800 hover:text-[#1E5328] transition-colors">
+                  +998 77 365 11 11
+                </a>
+              </div>
+
+            </div>
+
+            <div class="h-px bg-gray-100 my-5"></div>
+
+            <div class="flex items-center gap-4 transition-all duration-300 hover:translate-x-2">
+
+              <div class="w-12 h-12 sm:w-14 sm:h-14 shrink-0 rounded-full bg-[#D5A928] flex items-center justify-center">
+                <i class="fa-brands fa-telegram text-lg sm:text-xl text-white"></i>
+              </div>
+
+              <div class="min-w-0">
+                <p class="text-xs sm:text-sm text-gray-400 mb-1">
+                  Telegram
+                </p>
+
+                <a href="#" class="text-lg sm:text-xl md:text-2xl font-semibold text-gray-800 hover:text-[#1E5328] transition-colors break-all">
+                  @javohirazam0v
+                </a>
+              </div>
+
+            </div>
+
+            <div class="h-px bg-gray-100 my-5"></div>
+
+            <div class="flex items-start gap-4 transition-all duration-300 hover:translate-x-2">
+
+              <div class="w-12 h-12 sm:w-14 sm:h-14 shrink-0 rounded-full bg-[#1E5328] flex items-center justify-center">
+                <i class="fa-solid fa-location-dot text-lg sm:text-xl text-white"></i>
+              </div>
+
+              <div>
+                <p class="text-xs sm:text-sm text-gray-400 mb-1">
+                  Адрес
+                </p>
+
+                <h3 class="text-base sm:text-lg md:text-xl font-semibold text-gray-800 leading-relaxed">
+                  г. Ташкент, Сергелийский район
+                  <br class="hidden sm:block">
+                  улица Амира Темура 133
+                </h3>
+              </div>
+
+            </div>
+
+            <div class="h-px bg-gray-100 my-5"></div>
+
+            <div class="flex items-start gap-4 transition-all duration-300 hover:translate-x-2">
+
+              <div class="w-12 h-12 sm:w-14 sm:h-14 shrink-0 rounded-full bg-[#D5A928] flex items-center justify-center">
+                <i class="fa-regular fa-clock text-lg sm:text-xl text-white"></i>
+              </div>
+
+              <div>
+                <p class="text-xs sm:text-sm text-gray-400 mb-1">
+                  Время работы
+                </p>
+
+                <h3 class="text-base sm:text-lg md:text-xl font-semibold text-gray-800 leading-relaxed">
+                  06:00 - 20:00
+                  <br>
+                  <span class="text-gray-500 font-normal text-sm sm:text-base">
+                    Понедельник - Суббота
+                  </span>
+                </h3>
+              </div>
+
+            </div>
+
+            <a
+              href="tel:+998773651111"
+              class="mt-7 flex items-center justify-center gap-2 w-full bg-[#1E5328] text-white font-semibold text-sm sm:text-base py-3.5 rounded-xl transition-all duration-300 hover:bg-green-700 hover:-translate-y-0.5 hover:shadow-lg"
+            >
+              <i class="fa-solid fa-phone"></i>
+              Позвонить нам
+            </a>
+
+          </div>
+
+
+          <div class="w-full h-[350px] sm:h-[400px] lg:h-full min-h-[350px] rounded-2xl overflow-hidden shadow-xl shadow-green-900/10 transition-all duration-300 hover:shadow-2xl">
+
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6003.078858046003!2d69.22910877586916!3d41.21001377132293!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae6100604d6f07%3A0xcf2c0f9519a7fce9!2sToshkent%20Sergeli!5e0!3m2!1suz!2s!4v1784909722660!5m2!1suz!2s"
+              width="100%"
+              height="100%"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              class="w-full h-full"
+            ></iframe>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+<footer class="bg-[#163B1D] text-white">
+
+  <div class="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 sm:gap-8 lg:gap-12 py-12 sm:py-16 text-center sm:text-left">
+
+      <div class="sm:col-span-2 lg:col-span-1 flex flex-col items-center sm:items-start">
+
+        <a href="#home" class="inline-flex items-center gap-3 group">
+
+          <div
+            class="
+            w-14 h-14 sm:w-16 sm:h-16
+            rounded-2xl
+            bg-white
+            flex items-center justify-center
+            shadow-lg
+            transition-all duration-300
+            group-hover:scale-105
+            "
+          >
+            <div class="relative">
+
+              <span class="text-[#1E5328] text-3xl sm:text-4xl font-black">
+                N
+              </span>
+
+              <i
+                class="
+                fa-solid fa-leaf
+                absolute
+                -top-2
+                -right-3
+                text-green-600
+                text-sm
+                rotate-[-25deg]
+                "
+              ></i>
+
+            </div>
+          </div>
+
+          <div>
+            <h2 class="text-xl sm:text-2xl font-extrabold tracking-wide">
+              NATURA
+            </h2>
+
+            <p class="text-xs sm:text-sm text-green-200 tracking-widest">
+              НАТУРАЛЬНЫЕ ПРОДУКТЫ
+            </p>
+          </div>
+
+        </a>
+
+
+        <p class="text-green-100 text-base sm:text-lg leading-relaxed mt-6 max-w-sm">
+          Качественные и полезные продукты
+          <br class="hidden sm:block">
+          для тех, кто ценит натуральность.
+        </p>
+
+
+        <div class="flex items-center justify-center sm:justify-start gap-3 mt-6">
+
+          <a
+            href="#"
+            class="
+            w-10 h-10
+            rounded-full
+            bg-white/10
+            flex items-center justify-center
+            transition-all duration-300
+            hover:bg-white
+            hover:text-[#1E5328]
+            "
+          >
+            <i class="fa-brands fa-telegram"></i>
+          </a>
+
+          <a
+            href="#"
+            class="
+            w-10 h-10
+            rounded-full
+            bg-white/10
+            flex items-center justify-center
+            transition-all duration-300
+            hover:bg-white
+            hover:text-[#1E5328]
+            "
+          >
+            <i class="fa-brands fa-instagram"></i>
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <div>
+
+        <h3 class="text-lg sm:text-xl font-bold mb-5">
+          Меню
+        </h3>
+
+        <ul class="space-y-3 text-green-100">
+
+          <li>
+            <a
+              href="#home"
+              class="inline-block transition-all duration-300 hover:text-white hover:translate-x-1"
+            >
+              Главная
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#products"
+              class="inline-block transition-all duration-300 hover:text-white hover:translate-x-1"
+            >
+              Продукты
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#about"
+              class="inline-block transition-all duration-300 hover:text-white hover:translate-x-1"
+            >
+              О нас
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#advantages"
+              class="inline-block transition-all duration-300 hover:text-white hover:translate-x-1"
+            >
+              Наши преимущества
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#contacts"
+              class="inline-block transition-all duration-300 hover:text-white hover:translate-x-1"
+            >
+              Контакты
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <div>
+
+        <h3 class="text-lg sm:text-xl font-bold mb-5">
+          Продукты
+        </h3>
+
+        <ul class="space-y-3 text-green-100">
+
+          <li>
+            <a
+              href="#"
+              class="inline-block transition-all duration-300 hover:text-white hover:translate-x-1"
+            >
+              Грецкий орех
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="inline-block transition-all duration-300 hover:text-white hover:translate-x-1"
+            >
+              Фисташки
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="inline-block transition-all duration-300 hover:text-white hover:translate-x-1"
+            >
+              Маш
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="inline-block transition-all duration-300 hover:text-white hover:translate-x-1"
+            >
+              Фасоль
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="inline-block transition-all duration-300 hover:text-white hover:translate-x-1"
+            >
+              Нут
+            </a>
+          </li>
+
+          <li>
+            <a
+              href="#"
+              class="inline-block transition-all duration-300 hover:text-white hover:translate-x-1"
+            >
+              Сушёные фрукты
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+
+      <div>
+
+        <h3 class="text-lg sm:text-xl font-bold mb-5">
+          Свяжитесь с нами
+        </h3>
+
+
+        <div class="flex items-start justify-center sm:justify-start gap-3">
+
+          <i class="fa-solid fa-phone text-xl text-green-300 mt-1 shrink-0"></i>
+
+          <a
+            href="tel:+998773651111"
+            class="text-green-100 hover:text-white transition-colors"
+          >
+            +998 77 365 11 11
+          </a>
+
+        </div>
+
+
+        <div class="flex items-start justify-center sm:justify-start gap-3 mt-5">
+
+          <i class="fa-brands fa-telegram text-xl text-green-300 mt-1 shrink-0"></i>
+
+          <a
+            href="#"
+            class="text-green-100 hover:text-white transition-colors break-all"
+          >
+            @javohirazam0v
+          </a>
+
+        </div>
+
+
+        <div class="flex items-start justify-center sm:justify-start gap-3 mt-5">
+
+          <i class="fa-solid fa-location-dot text-xl text-green-300 mt-1 shrink-0"></i>
+
+          <p class="text-green-100 leading-relaxed">
+            г. Ташкент,
+            <br>
+            Сергелийский район,
+            <br>
+            улица Амира Темура 133
+          </p>
+
+        </div>
+
+
+        <div class="flex items-start justify-center sm:justify-start gap-3 mt-5">
+
+          <i class="fa-regular fa-clock text-xl text-green-300 mt-1 shrink-0"></i>
+
+          <p class="text-green-100 leading-relaxed">
+            06:00 — 20:00
+            <br>
+            Понедельник — Суббота
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <div class="border-t border-white/10 py-5">
+
+      <div class="flex flex-col sm:flex-row items-center justify-between gap-3">
+
+        <p class="text-sm text-green-200 text-center sm:text-left">
+          © 2026 Natura. Все права защищены.
+        </p>
+
+        <p class="text-sm text-green-200">
+          Натуральность • Качество • Доверие
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</footer>
+  </main>
+
+  <script>
+    (function () {
+      const menuToggle = document.getElementById('menuToggle');
+      const mobileMenu = document.getElementById('mobileMenu');
+      const iconOpen = document.getElementById('menuIconOpen');
+      const iconClose = document.getElementById('menuIconClose');
+
+      function openMenu() {
+        mobileMenu.classList.remove('hidden');
+        iconOpen.classList.add('hidden');
+        iconClose.classList.remove('hidden');
+        menuToggle.setAttribute('aria-expanded', 'true');
+      }
+
+      function closeMenu() {
+        mobileMenu.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+        menuToggle.setAttribute('aria-expanded', 'false');
+      }
+
+      menuToggle.addEventListener('click', function () {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        isOpen ? closeMenu() : openMenu();
+      });
+
+      document.querySelectorAll('[data-mobile-link]').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+
+      window.addEventListener('resize', function () {
+        if (window.innerWidth >= 768) closeMenu();
+      });
+    })();
+  </script>
+
+</body>
+</html>
